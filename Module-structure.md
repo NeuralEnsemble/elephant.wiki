@@ -21,6 +21,7 @@ could be at the top level.
 
 * `stochastic_processes` (we have also discussed trying to get this into SciPy or having as a separate package)
 * `surrogates` (e.g. jittered versions of spike trains)
+* `compatibility` (make it easy to port scripts using the old NeuroTools)
 
 ## Base modules
 
