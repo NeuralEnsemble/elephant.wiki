@@ -8,8 +8,7 @@ could be at the top level.
 
 * `spectral` (frequency and power-spectrum analysis)
 * `sta` (spike triggered averaging)
-* `spike_train_statistics` (e.g. inter-spike-intervals. Could be merged with spike_train_metrics)
-* `spike_train_metrics` (e.g. Victor-Purpura distance between two spike trains)
+* `spike_train_statistics` (e.g. inter-spike-intervals and spike train metrics)
 * `correlation`
 * `rate_estimation`
 * `signal_processing`
