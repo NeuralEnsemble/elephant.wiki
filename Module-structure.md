@@ -28,3 +28,4 @@ could be at the top level.
 * `core` - definition of additional data types (beyond Neo)
 * `errors`
 * `utils`
+* `legacy` - classes that correspond to the old NeuroTools classes, based on Neo, and an interface for migration to the new classes.  
