@@ -1,4 +1,4 @@
-# A proposal for the module structure of neurotools
+# A proposal for the module structure of elephant
 
 
 ## Analysis modules
