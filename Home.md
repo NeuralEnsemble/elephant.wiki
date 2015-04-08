@@ -1,6 +1,6 @@
-# Welcome to the elephant wiki!
+# Welcome to the Elephant wiki!
 
-Please visit the elephant documentation at:<br>
+Please visit the Elephant documentation at:<br>
 http://elephant.readthedocs.org/en/latest/index.html
 
 
