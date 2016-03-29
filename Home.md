@@ -2,8 +2,5 @@
 
 # Welcome to the Elephant wiki!
 
-Please visit the Elephant documentation at:<br>
+Please visit the documentation of the Electrophysiology Analysis Toolkit (Elephant) at:<br>
 http://elephant.readthedocs.org/en/latest/index.html
-
-
-We are currently discussing the [module structure](https://github.com/NeuralEnsemble/elephant/wiki/Module-structure).
